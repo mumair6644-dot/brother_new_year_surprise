@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Special New Year Surprise 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="fireworks"></canvas>
+  <div class="stars"></div>
+
+  <!-- PASSWORD SCREEN -->
+  <section id="loginScreen" class="screen">
+    <div class="terminal card">
+      <p class="small">SYSTEM.SECURE // 2027</p>
+      <h1>♡ PRIVATE SURPRISE ♡</h1>
+      <p class="typing" id="welcomeText"></p>
+      <p class="hint">Only special people can enter...</p>
+
+      <input type="password" id="password"
+        placeholder="Enter secret password">
+
+      <button onclick="unlock()">UNLOCK SURPRISE 🔓</button>
+      <p id="error"></p>
+      <p class="small">Hint: The bond that connects us ❤️</p>
+    </div>
+  </section>
+
+  <!-- MISSION SCREEN -->
+  <section id="missionScreen" class="screen hidden">
+    <div class="terminal card">
+      <p class="small">ACCESS GRANTED ✔</p>
+      <h1>MISSION 2027</h1>
+      <div id="missionText"></div>
+      <p class="glow">Preparing something special for you...</p>
+      <button onclick="startCountdown()">START THE SURPRISE 🚀</button>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN SCREEN -->
+  <section id="countScreen" class="screen hidden">
+    <div class="card">
+      <h1>Something magical is coming...</h1>
+      <p class="small">GET READY, BROTHERS! ❤️</p>
+      <div id="countNumber">5</div>
+      <p>New memories. New happiness. New beginnings.</p>
+    </div>
+  </section>
+
+  <!-- MAIN CELEBRATION -->
+  <main id="mainContent" class="hidden">
+
+    <section class="hero">
+      <p class="small">✨ A LITTLE SURPRISE MADE WITH LOVE ✨</p>
+      <h1>HAPPY NEW YEAR</h1>
+      <h2 class="year">2027 🎆</h2>
+      <p class="hero-text">
+        To two of the most special brothers in my world...
+      </p>
+      <div class="names">
+        <span>𝓐𝓻𝓼𝓪𝓵𝓪𝓷</span>
+        <span class="and">&</span>
+        <span>𝓐𝓫𝓭𝓾𝓵𝓵𝓪𝓱 𝓑𝓱𝓪𝓲</span>
+      </div>
+      <p class="hero-text">
+        This little surprise is just for you both! 🥹💗
+      </p>
+      <a href="#letter" class="scroll-link">SCROLL TO YOUR SURPRISE ↓</a>
+    </section>
+
+    <!-- LETTER -->
+    <section class="section" id="letter">
+      <h2>💌 A Letter From My Heart</h2>
+      <div class="card letter">
+        <p>Dear Arsalan and Abdullah Bhai,</p>
+        <p>
+          I don't know how to explain how special you both are to me.
+          Sometimes words are not enough to express what someone means
+          in our life.
+        </p>
+        <p>
+          Even if we are far away, please remember that distance can
+          never change the place you both have in my heart.
+        </p>
+        <p>
+          I pray this new year brings you endless smiles, beautiful
+          opportunities, success, peace and everything your hearts wish for.
+        </p>
+        <p>
+          Thank you for being such special people.
+          May our bond always remain beautiful. 🥹❤️
+        </p>
+        <h3>With lots and lots of love! 💗</h3>
+      </div>
+    </section>
+
+    <!-- BROTHER CARDS -->
+    <section class="section">
+      <h2>👑 My Two Special Stars 👑</h2>
+
+      <div class="brother-grid">
+        <div class="card brother-card">
+          <div class="crown">👑</div>
+          <h2 class="beautiful-name">𝓐𝓻𝓼𝓪𝓵𝓪𝓷</h2>
+          <p>One of my favourite blessings. 🌹</p>
+          <p>
+            May your life always shine brighter than the stars.
+            Keep smiling and keep achieving!
+          </p>
+          <button onclick="openGift('arsalanGift')">
+            OPEN YOUR SPECIAL GIFT 🎁
+          </button>
+          <div class="gift-message hidden" id="arsalanGift">
+            <h3>A little message for you ❤️</h3>
+            You deserve all the happiness in the world.
+            May every dream of yours come true.
+            Never forget how special you are! 🥹
+          </div>
+        </div>
+
+        <div class="card brother-card">
+          <div class="crown">👑</div>
+          <h2 class="beautiful-name gold">𝓐𝓫𝓭𝓾𝓵𝓵𝓪𝓱 𝓑𝓱𝓪𝓲</h2>
+          <p>A beautiful bond, always close to my heart. 💛</p>
+          <p>
+            May Allah fill your life with peace, success,
+            happiness and countless blessings.
+          </p>
+          <button onclick="openGift('abdullahGift')">
+            OPEN YOUR SPECIAL GIFT 🎁
+          </button>
+          <div class="gift-message hidden" id="abdullahGift">
+            <h3>A little message for you ❤️</h3>
+            You are truly special.
+            May Allah protect your smile, fulfil your wishes
+            and make every coming day beautiful. 🤲
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- URDU POETRY -->
+    <section class="section">
+      <h2>🌙 کچھ خاص الفاظ دل سے 🌙</h2>
+
+      <div class="card poetry-card">
+        <p>
+          رشتے لفظوں کے محتاج نہیں ہوتے،<br>
+          کچھ لوگ دل میں رہتے ہیں، پاس نہیں ہوتے۔<br>
+          فاصلے چاہے کتنے بھی بڑھ جائیں،<br>
+          اپنے کبھی دل سے دور نہیں ہوتے۔ 💗
+        </p>
+        <div class="poetry-divider">✦ ✦ ✦</div>
+        <p>
+          دعاؤں میں جن کا ذکر ہو،<br>
+          وہ لوگ بہت خاص ہوتے ہیں۔<br>
+          چاہے دور ہوں نظروں سے،<br>
+          مگر دل کے بہت پاس ہوتے ہیں۔ 🌹
+        </p>
+        <div class="poetry-divider">✦ ✦ ✦</div>
+        <p>
+          نیا سال خوشیوں کی سوغات لائے،<br>
+          ہر دن آپ کے لیے نئی مسکراہٹ لائے۔<br>
+          اللہ کرے آپ کے تمام خواب پورے ہوں،<br>
+          اور زندگی ہر لمحہ خوبصورت بن جائے۔ 🤲
+        </p>
+      </div>
+    </section>
+
+    <!-- EXTRA GIFTS -->
+    <section class="section">
+      <h2>🎀 Little Gifts For You Both 🎀</h2>
+      <p>Choose any gift and open it! 🥹</p>
+
+      <div class="gift-grid">
+        <button onclick="giftAlert('hug')">🫂<br>Virtual Hug</button>
+        <button onclick="giftAlert('rose')">🌹<br>A Rose</button>
+        <button onclick="giftAlert('dua')">🤲<br>Special Dua</button>
+        <button onclick="giftAlert('star')">⭐<br>Secret Message</button>
+        <button onclick="giftAlert('heart')">💗<br>Love Box</button>
+        <button onclick="giftAlert('luck')">🍀<br>Good Luck</button>
+      </div>
+    </section>
+
+    <!-- SECRET REVEAL -->
+    <section class="section">
+      <div class="card secret-card">
+        <h2>🤫 One Last Secret...</h2>
+        <p>There is something I want you both to know.</p>
+        <button onclick="revealSecret()">REVEAL MY SECRET 💌</button>
+        <div id="secretMessage" class="hidden">
+          <h2>🥹❤️</h2>
+          <p>
+            Distance can never change how special you both are to me.
+            You both will always have a special place in my heart.
+          </p>
+          <p>Never ever forget that! 💗</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DUA -->
+    <section class="section">
+      <div class="card dua-card">
+        <h2>🤲 A Special Dua For You Both</h2>
+        <p class="urdu-dua">
+          یا اللہ! ان دونوں کی زندگی خوشیوں سے بھر دے،
+          ہر مشکل آسان فرما، ہر دعا قبول فرما،
+          اور ہمیشہ اپنی حفاظت میں رکھ۔ آمین۔ ❤️
+        </p>
+        <p>
+          May Allah bless you with good health, halal success,
+          peace, happiness and a beautiful future.
+        </p>
+        <h2>AAMEEN SUM AAMEEN 🤲</h2>
+      </div>
+    </section>
+
+    <!-- SIGNATURE -->
+    <footer class="footer">
+      <p>This little world of happiness is made with love by...</p>
+      <h1 class="signature">𝓡𝓸𝓸𝓱 𝓝𝓪𝔂𝓪𝓫</h1>
+      <h2 class="signature-two">✦ X ✦ 𝓜𝓪𝓻𝔂𝓪𝓶</h2>
+      <p>For two very special brothers. 💗</p>
+      <p class="small">A million duas, endless love and forever memories.</p>
+
+      <button onclick="replaySurprise()">↻ REPLAY OUR SURPRISE</button>
+      <p class="small">MADE WITH LOVE ♡ 2027</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
